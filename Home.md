@@ -45,7 +45,7 @@
             text-align: center;
         }
         main {
-            padding: 20px;
+            padding: 10px;
         }
         footer {
             background-color: #333;
