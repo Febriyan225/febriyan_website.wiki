@@ -1,5 +1,4 @@
 ``Welcome to the febriyan_website wiki!
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
