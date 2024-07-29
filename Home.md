@@ -1,49 +1,6 @@
 ``Welcome to the febriyan_website wiki!
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jasa Pembuatan Website</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-            color: #333;
-        }
-        header {
-            background-color: #4CAF50;
-            color: white;
-            text-align: center;
-            padding: 1em 0;
-        }
-        main {
-            padding: 20px;
-            max-width: 800px;
-            margin: 20px auto;
-            background-color: white;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-        }
-        h1, h2, p {
-            margin: 20px 0;
-        }
-        .contact-icons {
-            display: flex;
-            justify-content: center;
-            margin-top: 40px;
-        }
-        .contact-icons a {
-            margin: 0 10px;
-            text-decoration: none;
-        }
-        .contact-icons img {
-            width: 40px;
-            height: 40px;
-        }
-    </style>
-</head>
-<body>
+<head
     <header>
         <h1>Selamat datang di website kami</h1>
     </header>
