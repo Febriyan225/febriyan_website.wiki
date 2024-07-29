@@ -54,7 +54,7 @@
         <h2>Kontak Kami</h2>
        <div class="contact-icond"></div> 
         <div class="contact-icons">
-            <a href="https://wa.me/"+62 882-1672-8507" target="_blank">
+            <a href="https://wa.me/"+62 882-1672-8507 target="_blank">
                 <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
             </a>
             <a href="https://www.instagram.com/username_instagram_anda" target="_blank">
